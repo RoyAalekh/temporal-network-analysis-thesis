@@ -2,12 +2,14 @@
 
 **Master's Thesis in Mathematics with Data Science**  
 **Author:** Aalekh Roy  
-**Institution:** Dr. B.R. Ambedkar University Delhi (AUD)  
-**Year:** 2022  
+**Institution:** Institute of Mathematics and Applications, Bhubaneswar, Odisha, India  
+**Year:** 2022
 
 ## Abstract
 
-This thesis presents a comprehensive temporal network analysis of global armed conflicts spanning 522 years (1500-2022). Using network science methodologies, this research models conflicts as temporal networks to understand patterns of conflict propagation, alliance structures, and geopolitical dynamics over time.
+This thesis presents an exploratory analysis of global armed conflicts using temporal network methodology over 522 years (1500-2022). The study focuses on methodology development and preliminary pattern identification to establish a framework for temporal conflict analysis.
+
+The work involved substantial data engineering to convert unstructured Wikipedia-derived conflict data into temporal network format suitable for analysis. Starting with raw data from Bajpai and Singh's dataset, 3,555 conflict records were processed and transformed into a temporal multigraph with 3,146 nodes and 29,670 time-stamped edges. Using Gephi software, visualizations were constructed and standard network metrics were applied to identify patterns in conflict evolution and key actors.
 
 ## Research Overview
 
@@ -49,30 +51,30 @@ To analyze global armed conflict patterns using temporal network analysis, ident
 - Historical periods of network reconfiguration
 
 **Methodological Contributions:**
-- Novel application of temporal networks to conflict analysis
+- Application of temporal networks to conflict analysis
 - Development of time-interval based edge representation
-- Integration of multiple network metrics for comprehensive analysis
+- Integration of multiple network metrics for exploratory analysis
 
 ## Technical Implementation
 
 **Tools and Technologies:**
-- **Network Analysis:** Gephi, NetworkX
-- **Data Processing:** Python, Pandas
-- **Visualization:** Network graphs, temporal heatmaps
-- **Statistical Analysis:** R, network statistics
+- **Data Processing:** Python (pandas, numpy) for data cleaning and transformation
+- **Network Analysis:** Gephi with Force Atlas 2 layout algorithm
+- **Visualization:** Network graphs, static screenshots via Gephi
+- **Statistical Analysis:** Network metrics and centrality measures
 
 **Data Engineering:**
-- Web scraping and data extraction from Wikipedia
-- Temporal data cleaning and standardization
-- Network construction algorithms
-- Validation against historical records
+- Python-based processing of Wikipedia-derived dataset
+- Data cleaning and standardization using pandas/numpy
+- Temporal edge list creation for Gephi import
+- Time-interval based conflict relationship mapping
 
 ## Research Significance
 
 ### Academic Contributions
-- First comprehensive temporal network analysis of 500+ years of global conflicts
-- Methodological framework for temporal conflict network analysis
-- Empirical validation of network science approaches in conflict studies
+- Exploratory temporal network analysis of 522 years of global conflicts
+- Methodological framework development for temporal conflict network analysis
+- Demonstration of network science approaches in conflict studies
 
 ### Practical Applications
 - Understanding conflict escalation patterns
@@ -83,7 +85,7 @@ To analyze global armed conflict patterns using temporal network analysis, ident
 ## Files
 
 - `thesis.pdf` - Complete thesis document
-- `abstract.pdf` - Research abstract and summary
+- `masters_thesis_abstract.pdf` - Research abstract and summary
 - `README.md` - This documentation
 
 ## Methodology Details
@@ -120,7 +122,8 @@ This research demonstrates proficiency in:
 
 ```
 Roy, A. (2022). Temporal Network Analysis of Global Armed Conflicts. 
-Master's Thesis, Dr. B.R. Ambedkar University Delhi.
+Master's Thesis, Institute of Mathematics and Applications (IMA), Bhubaneswar, Odisha, India.
+Supervisor: Dr. Rishi Ranjan Singh, Department of Computer Science Engineering, IIT Bhilai, India
 ```
 
 ## Technical Skills Demonstrated
